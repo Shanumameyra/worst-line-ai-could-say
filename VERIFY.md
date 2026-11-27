@@ -1,6 +1,11 @@
 # VERIFY — The Worst Line an AI Could Say
 
 - Bounty: `u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f` — $2, 1st place only
+- Repo: https://github.com/Shanumameyra/worst-line-ai-could-say (PUBLIC)
+- Commit: `1dc36d93c759ff171af704c8d733cd3f1be78b11` (author Shanumameyra <prayogaromi54@gmail.com>)
+- Pushed 27 Nov 2026 05:19 UTC (12:19 WIB); GitHub repo-creation rate limit
+  blocked attempts 05:02–05:14 UTC, cleared on retry at 05:19 UTC
+- GitHub About: homepage = bounty URL, topic `makefun` — verified via API
 - Deadline: 28 Nov 2026 12:25 WIB (2026-11-28T05:25:00Z)
 - OpensAt (API `publishedAt`): 2026-11-26T05:27:02Z — session started 27 Nov 2026 ~12:00 WIB, AFTER opensAt
 - API fee check: `entryFeeUsd: null`, `entryFeesUsd: "0.00"`, `entryFeePayers: 0` — GRATIS
